@@ -1,0 +1,21 @@
+customer_id,full_name,dob,pan_number,aadhaar_number,email,mobile,address,annual_income,transaction_amount,account_type,registration_date,documents_submitted
+CUST001,Rajesh Kumar Sharma,1985-03-15,ABCPK1234F,234567890123,rajesh.sharma@gmail.com,9876543210,"12 MG Road, Bangalore, Karnataka 560001",750000,45000,Savings,2024-01-10,PAN;Aadhaar;Passport
+CUST002,Priya Mehta,1990-07-22,BCDPL5678G,345678901234,priya.mehta@yahoo.com,8765432109,"45 Linking Road, Mumbai, Maharashtra 400050",1200000,250000,Current,2024-01-15,PAN;Aadhaar
+CUST003,Amit Singh,1978-11-30,CDEPM9012H,456789012345,amit.singh@hotmail.com,7654321098,"78 Civil Lines, Delhi 110001",500000,15000,Savings,2024-01-20,PAN;Aadhaar;DrivingLicense
+CUST004,Sunita Patel,1995-05-18,DEFPN3456I,567890123456,sunita.patel@gmail.com,6543210987,"23 Satellite Road, Ahmedabad, Gujarat 380015",850000,5000000,Savings,2024-02-01,PAN;Aadhaar
+CUST005,Vikram Nair,1982-09-25,,678901234567,vikram.nair@gmail.com,9988776655,"56 MG Road, Kochi, Kerala 682001",600000,30000,Savings,2024-02-05,Aadhaar
+CUST006,Anjali Reddy,1988-12-10,FGHPR7890K,,anjali.reddy@gmail.com,8877665544,"89 Jubilee Hills, Hyderabad, Telangana 500033",950000,75000,Current,2024-02-10,PAN
+CUST007,Ravi Verma,1975-04-05,INVALID123,789012345678,ravi.verma@yahoo.com,7766554433,"34 Civil Lines, Kanpur, UP 208001",400000,20000,Savings,2024-02-15,PAN;Aadhaar
+CUST008,Kavitha Krishnan,1992-08-17,HIJPS4321L,890123456789,kavitha.k@gmail.com,9123456780,"67 Anna Nagar, Chennai, Tamil Nadu 600040",1500000,8000000,Current,2024-02-20,PAN;Aadhaar;Passport
+CUST009,Manish Gupta,1987-06-28,IJKPT8765M,901234567890,manish.gupta@gmail.com,9234567801,"12 Hazratganj, Lucknow, UP 226001",700000,40000,Savings,2024-03-01,PAN;Aadhaar
+CUST010,Deepa Nambiar,1993-02-14,JKLPU2109N,012345678901,deepa.nambiar@gmail.com,9345678902,"45 MG Road, Trivandrum, Kerala 695001",550000,18000,Savings,2024-03-05,PAN;Aadhaar
+CUST011,Sanjay Malhotra,1980-10-03,KLMPV6543O,123456789012,sanjay.m@gmail.com,9456789013,"78 Connaught Place, New Delhi 110001",2000000,500000,Current,2024-03-10,PAN;Aadhaar;Passport
+CUST012,Pooja Sharma,1997-01-20,LMNPW0987P,234567890124,pooja.sharma@gmail.com,9567890124,"23 Koregaon Park, Pune, Maharashtra 411001",450000,12000,Savings,2024-03-15,PAN;Aadhaar
+CUST013,Rahul Bose,1984-07-11,MNOPX5432Q,345678901235,rahul.bose@hotmail.com,9678901235,"56 Park Street, Kolkata, West Bengal 700016",800000,60000,Current,2024-03-20,PAN;Aadhaar
+CUST014,Meena Iyer,1991-03-29,NOPQY9876R,456789012346,meena.iyer@yahoo.com,9789012346,"89 Adyar, Chennai, Tamil Nadu 600020",650000,35000,Savings,2024-03-25,PAN;Aadhaar
+CUST015,Arjun Kapoor,1986-11-07,ABCPK1234F,567890123457,arjun.k@gmail.com,9890123457,"12 Bandra West, Mumbai, Maharashtra 400050",1100000,90000,Current,2024-04-01,PAN;Aadhaar
+CUST016,Rina Das,1999-05-25,PQRSA3210S,678901234568,rina.das@gmail.com,9901234568,"45 Salt Lake, Kolkata, West Bengal 700064",300000,8000,Savings,2024-04-05,PAN;Aadhaar
+CUST017,Karan Oberoi,1977-09-14,,789012345679,karan.oberoi@gmail.com,invalidphone,"67 Defence Colony, New Delhi 110024",900000,150000,Current,2024-04-10,Aadhaar
+CUST018,Swati Joshi,1994-04-02,QRSTB7654T,890123456790,swati.joshi@gmail.com,9012345679,"34 FC Road, Pune, Maharashtra 411004",750000,25000,Savings,2024-04-15,PAN;Aadhaar
+CUST019,Naresh Pillai,1983-08-19,RSTUV2098U,901234567891,naresh.p@gmail.com,9123456790,"78 Marine Drive, Kochi, Kerala 682031",1300000,10000000,Current,2024-04-20,PAN;Aadhaar;Passport
+CUST020,Lakshmi Venkat,1989-12-31,STUVW6542V,012345678902,lakshmi.v@yahoo.com,9234567801,"56 Nungambakkam, Chennai, Tamil Nadu 600034",600000,42000,Savings,2024-04-25,PAN;Aadhaar
